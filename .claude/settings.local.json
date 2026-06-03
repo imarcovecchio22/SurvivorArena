@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for dir:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/nacho/SurvivorArena/**)",
+      "Bash(done)",
+      "Bash(ls -1 -d */)",
+      "Bash(powershell -Command \"\n\\\\$f = 'C:/Users/nacho/SurvivorArena/Assets/_Project/Prefabs/Enemies/Enemy_Boss.prefab'\n\\\\$content = Get-Content \\\\$f -Raw\n\\\\$content = \\\\$content -replace '  _destroyDelay: 1\\\\r?\\\\n--- !u!95', \\\\\"  _destroyDelay: 1\\\\`n  _coinValue: 5\\\\`n--- !u!95\\\\\"\nSet-Content \\\\$f \\\\$content -NoNewline\nWrite-Host 'done'\n\")",
+      "Bash(powershell -Command \"\n\\\\$f = 'C:/Users/nacho/SurvivorArena/Assets/_Project/Prefabs/Enemies/Boss_Summoner.prefab'\n\\\\$content = Get-Content \\\\$f -Raw\n\\\\$content = \\\\$content -replace '  _minionPrefabs:\\\\r?\\\\n  - \\\\{fileID: 0\\\\}\\\\r?\\\\n  - \\\\{fileID: 0\\\\}', '  _minionPrefabs:\n  - {fileID: 7425621328468654411, guid: 6999f1b1391bdb54f8b1b01a5ae06c34, type: 3}\n  - {fileID: 7425621328468654411, guid: e2a2b3c4d5e6f7890123456789abcd15, type: 3}'\nSet-Content \\\\$f \\\\$content -NoNewline\nWrite-Host 'Done'\n\")"
+    ]
+  }
+}

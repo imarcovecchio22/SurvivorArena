@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+UserSettings/
+[Bb]uild/
+[Bb]uilds/
+MemoryCaptures/
